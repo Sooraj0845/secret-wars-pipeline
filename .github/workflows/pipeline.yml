@@ -1,0 +1,71 @@
+name: Secret Wars YouTube Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode ID (e.g. ep01)"
+        required: true
+        default: "ep01"
+      renderer:
+        description: "Video renderer"
+        required: true
+        default: "ffmpeg"
+        type: choice
+        options:
+          - ffmpeg
+          - hyperframes
+      caption_engine:
+        description: "Caption engine"
+        required: true
+        default: "edge"
+        type: choice
+        options:
+          - edge
+          - whisper
+      skip_upload:
+        description: "Dry run (skip YouTube upload)"
+        required: true
+        default: true
+        type: boolean
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run pipeline
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          SKIP_FLAG=""
+          if [ "${{ inputs.skip_upload }}" = "true" ]; then
+            SKIP_FLAG="--skip-upload"
+          fi
+          python scripts/run_pipeline.py \
+            --episode "${{ inputs.episode }}" \
+            --renderer "${{ inputs.renderer }}" \
+            --caption-engine "${{ inputs.caption_engine }}" \
+            $SKIP_FLAG
+
+      - name: Upload preview video artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.episode }}-output
+          path: output/
