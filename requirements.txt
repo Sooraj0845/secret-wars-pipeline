@@ -1,0 +1,12 @@
+# Core zero-investment pipeline dependencies
+edge-tts
+pillow
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+python-dotenv
+
+# Optional engines (uncomment if running Whisper auto-captions or local Kokoro TTS)
+# openai-whisper
+# kokoro-onnx
+# soundfile
