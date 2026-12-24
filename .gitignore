@@ -1,0 +1,25 @@
+# Pipeline outputs
+output/
+*.mp4
+*.mp3
+*.srt
+*.wav
+
+# Secrets & local config
+client_secret.json
+.env
+token.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node / HyperFrames temp
+node_modules/
+renders/
+
+# Workspace uploaded source files
+user_uploaded_files/
