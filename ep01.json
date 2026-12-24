@@ -1,0 +1,58 @@
+{
+  "id": "ep01",
+  "title": "Secret Wars: When Doom Stole God's Power & Broke the Multiverse",
+  "description": "Two grieving fathers. One shattered multiverse. From Jonathan Hickman's 2015 Secret Wars comic lore to the predicted Avengers: Secret Wars (2027) clash—this is how Doctor Doom built Battleworld from the ashes of colliding Earths.\n\nDisclaimer: MCU Secret Wars (2027) elements are predictions and fan theories based on Doomsday reports, not confirmed leaks.\n\n#SecretWars #AvengersSecretWars #DoctorDoom #Battleworld #MarvelAnime #MCU #Shorts",
+  "tags": [
+    "Secret Wars",
+    "Avengers Secret Wars",
+    "Doctor Doom",
+    "Battleworld",
+    "Steve Rogers",
+    "Reed Richards",
+    "Marvel Anime",
+    "MCU 2027",
+    "Comic Lore",
+    "Shorts"
+  ],
+  "aspect_ratio": "9:16",
+  "voice": "en-US-ChristopherNeural",
+  "fallback_voice": "hi-IN-MadhurNeural",
+  "style": "anime-3d",
+  "fps": 30,
+  "renderer": "ffmpeg",
+  "caption_engine": "edge",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "narration": "What happens when a grieving man steals the power of God? Two Earths collide in a blinding white void—and when the ash clears, only one ruler stands over a stitched-together nightmare called Battleworld.",
+      "visual_prompt": "High-contrast 3D cel-shaded shonen anime, pitch-black void torn by white-gold incursion lightning, two parallel planets shattering into glowing fragments above a jagged obsidian castle, dramatic wide camera push, razor-sharp ink lines, deep chiaroscuro shadows",
+      "background_file": "ep01_scene01.png",
+      "accent_color": "#00e676",
+      "title_card": "BATTLEWORLD RISES"
+    },
+    {
+      "id": "scene_02",
+      "narration": "Doctor Doom sits alone on his stone throne, clutching a cracked family photo. In the comics, he stole Reed Richards's family to fill the void. In the predicted 2027 story, he blames Steve Rogers for losing everything—and uses the World Heart to rewrite reality.",
+      "visual_prompt": "3D anime close-up inside a colossal shadowed throne hall, armored hooded monarch in dark emerald cloak and gleaming metallic mask looking down at a pulsing golden-green energy orb, drifting ash and rim lighting, dramatic suspenseful framing",
+      "background_file": "ep01_scene02.png",
+      "accent_color": "#ffd54f",
+      "title_card": "TWO GRIEVING FATHERS"
+    },
+    {
+      "id": "scene_03",
+      "narration": "Beneath the cheering crowds of a brutal arena, one man still remembers the old world. Forced to fight as Nomad, Steve Rogers carries the grief of a lost son—and one flicker of recognition in the stands sparks the rebellion.",
+      "visual_prompt": "High-contrast cel-shaded 3D anime action shot, bearded warrior in battered gladiator armor raising a scarred round shield inside a roaring dusty colosseum, intense stadium flares and dynamic speed lines, wind whipping cloak, determined glowing eyes",
+      "background_file": "ep01_scene03.png",
+      "accent_color": "#ff5252",
+      "title_card": "THE SPARK OF REBELLION"
+    },
+    {
+      "id": "scene_04",
+      "narration": "Because Doom's godhood is borrowed, not earned. Between a frozen Scarlet Witch, a secret double agent, and a broken family waking from his spell—Battleworld isn't a paradise. It's a prison about to shatter.",
+      "visual_prompt": "Epic 3D anime split-energy climax, crimson chaos energy fracturing green sorcery barriers, glowing crystalline vault cracking open, dramatic zoom out through sparks and lightning, high-contrast theatrical anime lighting",
+      "background_file": "ep01_scene04.png",
+      "accent_color": "#e040fb",
+      "title_card": "THE PRISON CRACKS"
+    }
+  ]
+}
